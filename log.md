@@ -1,0 +1,19 @@
+# Work and verification log
+
+26 December 2026 UTC. We checked the [problem page](https://openrsi.foundation/openrsi-physics/commons/p/PC-008518/), the contribution index and issue searches for both formats of the problem number. We read Brown, Hickman, Sokal and Wagner [Section 6.2 and Theorem 4.4](https://arxiv.org/abs/math/0012033). The related [issue 6956 on PC-8517](https://github.com/OpenRSI-Foundation/physics-commons/issues/6956) concerns eventual behavior. [Eriksson, Section 1](https://airr.science/papers/ARR-2026-5FDT2JYMVZ8R4BQ1/) leaves the finite range untreated. We found no submission resolving these four cases. This search cannot establish priority.
+
+## Reducing the infinite family
+
+Numerical roots for the complete bipartite graphs suggested rational cutoffs separating their outer roots from other candidates. We used a reciprocal variable centered at 1 and the transfer matrix of each path. The coefficients are flow polynomials, allowing an exact split between short paths and entire disks of remaining path variables. Multiplying by a truncated inverse of the constant coefficient in the remaining variables reduced the losses from taking absolute values. The comparison roots were later bounded by an integer Schur recursion.
+
+The first Python experiments used direct subset inclusion-exclusion, degree partitions and exact polynomial arithmetic at coranks four and five. A separate implementation generated graphs by open ears and used binary cycles to find the supports. Merely dividing all lengths into one and at least two left two unresolved leaves at each of coranks five through seven. In each, a parallel class had a length-one member. Gluing a cycle along that edge reduces the corank and treats the entire class. The final proof applies this reduction first to every parallel class, with strict lower-corank comparisons, and then verifies all remaining branches.
+
+## Independent checks
+
+* The second enumeration starts with all nondecreasing lists of excess degrees summing to $2k-2$. For each list it fills the upper triangle of a symmetric multiplicity matrix one row at a time, enforcing residual degrees. Vertices with identical original degrees and earlier columns may be ordered by their multiplicity in the current row. Connectivity after each single vertex deletion is checked directly. The two enumerations share the relabeling routine and use different generation procedures. Their sets agree at every tested corank.
+* The main flow calculation uses unions of binary cycles and subtracts smaller supports only. The alternate calculation scans all edge subsets, finds connected components, expands the corank powers and performs full Boolean inclusion-exclusion. It compares every coefficient, including zeros. This covered every kernel for coranks three through six. At seven we tested the first ten and every 97th one in the sorted list, 186 in total. The main proof covers all 17,133 at seven.
+* At each corank we changed a coefficient and required the direct comparison to fail. A test polynomial $1-5z$ on $|z|\le1/4$ has an interior zero and failed the proposed nonvanishing test at all three inverse degrees.
+* A separate check used isolating intervals and rectangles for the complete bipartite graph roots. For the other two-vertex cases it expanded the two terminal color classes to obtain $[(-z)^s(1-z^2)^t-z(-1)^s(1-z)^t]/(1-z)$, agreeing with the inclusion-exclusion formula for every coefficient.
+* Two independent readings checked graph generation, the path factor, the induction including duplicate edges and articulation points, support extraction, mask ordering, rounding directions, integer ranges and the root test on the boundary.
+
+The bounds for the other graphs are sufficient separating bounds. We have not identified the second largest radius and do not assert an exact comparison at larger coranks from this finite verification.

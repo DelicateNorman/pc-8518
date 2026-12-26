@@ -1,0 +1,30 @@
+{"timestamp": "2026-12-26T19:02:33.735Z", "action": "Inspected PC-8518 and the related asymptotic question."}
+{"timestamp": "2026-12-26T19:02:40.927Z", "action": "Searched for same-problem issues and the related corank question."}
+{"timestamp": "2026-12-26T19:02:50.844Z", "action": "Read the prior issue about the eventual Potts-radius result."}
+{"timestamp": "2026-12-26T19:03:09.581Z", "action": "Retrieved the conjecture paper, inspected its theta theorem and estimated candidate radii numerically."}
+{"timestamp": "2026-12-26T19:03:45.567Z", "action": "Read Section 6.2 on blocks and the extremal graph question."}
+{"timestamp": "2026-12-26T19:04:18.236Z", "action": "Prototyped a reciprocal-polynomial test with direct inclusion-exclusion. An unavailable polynomial method stopped the first run."}
+{"timestamp": "2026-12-26T19:04:23.943Z", "action": "Replaced the unsupported operations and tested the non-theta kernels at corank four."}
+{"timestamp": "2026-12-26T19:04:36.637Z", "action": "Began a direct test at corank five."}
+{"timestamp": "2026-12-26T19:05:56.778Z", "action": "Implemented a second kernel generation method by adding ears and canonicalizing edge lists."}
+{"timestamp": "2026-12-26T19:06:17.046Z", "action": "Checked the direct corank-five results and the new graph counts."}
+{"timestamp": "2026-12-26T19:07:16.379Z", "action": "Implemented a faster cycle-support calculation and integer weighted coefficient test."}
+{"timestamp": "2026-12-26T19:07:33.502Z", "action": "Started the corank-seven test with all edges eligible for direct paths."}
+{"timestamp": "2026-12-26T19:07:45.987Z", "action": "Located unresolved cases with a direct edge parallel to longer paths."}
+{"timestamp": "2026-12-26T19:08:01.725Z", "action": "Applied induction by cycle gluing to exclude direct edges in parallel classes before branching."}
+{"timestamp": "2026-12-26T19:08:42.695Z", "action": "Confirmed exhaustive non-theta checks through corank seven."}
+{"timestamp": "2026-12-26T19:09:09.250Z", "action": "Tested a separate split for the two-vertex kernels."}
+{"timestamp": "2026-12-26T19:10:25.840Z", "action": "Implemented exact polynomial disk tests and integer root-radius comparisons for theta graphs."}
+{"timestamp": "2026-12-26T19:10:46.454Z", "action": "Began a separate graph enumeration by degree sequences and adjacency rows."}
+{"timestamp": "2026-12-26T19:11:11.532Z", "action": "Extended the graph comparison to all coranks through seven."}
+{"timestamp": "2026-12-26T19:11:42.654Z", "action": "Packaged the integer verification and ran it with regenerated graph lists."}
+{"timestamp": "2026-12-26T19:12:05.018Z", "action": "Added direct full subset comparisons, changed coefficients and an invalid nonvanishing example."}
+{"timestamp": "2026-12-26T19:12:13.409Z", "action": "Rechecked the open problem and evaluation method."}
+{"timestamp": "2026-12-26T19:12:21.308Z", "action": "Inspected graph and coefficient cross-check results."}
+{"timestamp": "2026-12-26T19:12:58.958Z", "action": "Verified the main certificate counts and located the eventual extremal result."}
+{"timestamp": "2026-12-26T19:13:24.882Z", "action": "Read the eventual theorem and its scope in the original working paper."}
+{"timestamp": "2026-12-26T19:16:21.131Z", "action": "Drafted the complete finite proof, including branching, arithmetic and the induction."}
+{"timestamp": "2026-12-26T19:16:42.003Z", "action": "Read the typeset proof and checked the verification totals."}
+{"timestamp": "2026-12-26T19:16:49.650Z", "action": "Reran the packaged proof and optional audit together from a fresh temporary directory."}
+{"timestamp": "2026-12-26T19:17:08.859Z", "action": "Checked the current submission form, contribution index and both issue-number formats."}
+{"timestamp": "2026-12-26T19:18:06.949Z", "action": "Wrote reproduction instructions, verification evidence and scope limitations."}

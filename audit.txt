@@ -1,0 +1,10 @@
+Degree sequence enumeration agrees at corank 3 graphs 4
+Degree sequence enumeration agrees at corank 4 graphs 17
+Degree sequence enumeration agrees at corank 5 graphs 118
+Degree sequence enumeration agrees at corank 6 graphs 1198
+Degree sequence enumeration agrees at corank 7 graphs 17133
+k 3 full subset checks 4 negative controls passed
+k 4 full subset checks 17 negative controls passed
+k 5 full subset checks 118 negative controls passed
+k 6 full subset checks 1198 negative controls passed
+k 7 full subset checks 186 negative controls passed
